@@ -47,19 +47,19 @@
 
 </details>
 
-- [Feats](Feats)
+[Feats](Feats)
 
-- [Languages](Languages)
+[Languages](Languages)
 
-- [Spells](Spells)
+[Spells](Spells)
 
-- [Backgrounds](Backgrounds)
+[Backgrounds](Backgrounds)
 
 ## Items
-- [Armour and Shields](Armour-and-Shields)
+[Armour and Shields](Armour-and-Shields)
 
-- [Items List](Items-List)
+[Items List](Items-List)
 
-- [Wealth](Wealth)
+[Wealth](Wealth)
 
-- [Weapons and Properties](Weapons-and-Properties)
+[Weapons and Properties](Weapons-and-Properties)
