@@ -1,6 +1,6 @@
-Amongst the warring armies, a few voices are heard above the shelling artillery and exploding bolt rounds. These voices ring true, inspiring the people around them, uplifting even the common man to a warrior of vengeance to strike down the enemies that surround them. Crusaders inspire those around them to perform courageous acts, bolster themselves against oncoming hordes of foes, and deliver righteous retribution upon those who dare to put themselves in opposition to their cause. In times of dire need, a crusader may even implore their god or deity for aid, sending down an angel or daemon of great power to serve them, or manifesting a miracle into existence.
+_Amongst the warring armies, a few voices are heard above the shelling artillery and exploding bolt rounds. These voices ring true, inspiring the people around them, uplifting even the common man to a warrior of vengeance to strike down the enemies that surround them. Crusaders inspire those around them to perform courageous acts, bolster themselves against oncoming hordes of foes, and deliver righteous retribution upon those who dare to put themselves in opposition to their cause. In times of dire need, a crusader may even implore their god or deity for aid, sending down an angel or daemon of great power to serve them, or manifesting a miracle into existence._
 
-Quick Build
+### Quick Build
 
 You can make a crusader quickly by following these suggestions. First, make Strength or Dexterity your highest ability modifier, depending if you want to focus on melee or ranged combat (or finesse weapons). Your next highest score should be Constitution. Second, choose the acolyte background.
 
