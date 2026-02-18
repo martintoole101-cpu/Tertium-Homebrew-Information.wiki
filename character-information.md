@@ -1,1 +1,0 @@
-[Berserker](character-information/Berserker)
