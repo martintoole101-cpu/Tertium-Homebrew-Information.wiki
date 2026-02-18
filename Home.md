@@ -20,10 +20,10 @@ Welcome to the Tertium-Homebrew-Information wiki!
 - [Spells](Spells)
 
 ## Items
-- [Armour and Shields](home/Armour-and-Shields)
+- [Armour and Shields](Armour-and-Shields)
 
-- [Items List](home/Items-List)
+- [Items List](Items-List)
 
-- [Wealth](home/Wealth)
+- [Wealth](Wealth)
 
-- [Weapons and Properties](home/Weapons-and-Properties)
+- [Weapons and Properties](Weapons-and-Properties)
