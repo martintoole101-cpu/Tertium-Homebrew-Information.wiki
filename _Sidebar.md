@@ -1,6 +1,6 @@
 # [Home](Home)
 
-## [Lore](Lore)
+## Lore
 
 - [Tertium Introduction](Tertium-Introduction)
 
