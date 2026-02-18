@@ -1,14 +1,14 @@
-A tall human tribesman strides through blizzards, draped in fur and hefting his axe. He laughs as he charges towards the group of orks that dared to attack his feral world’s villages.
+_A tall human tribesman strides through blizzards, draped in fur and hefting his axe. He laughs as he charges towards the group of orks that dared to attack his feral world’s villages._
 
-An ogryn snarls at the latest challenger to his authority, ready to  break his opponent’s neck with his bare hands, as he did the last six opponents.
+_An ogryn snarls at the latest challenger to his authority, ready to  break his opponent’s neck with his bare hands, as he did the last six opponents._
 
-Frothing from the mouth, a Blood Angel slams his gauntlet into the face of his dark eldar foe, then turns to drive his armoured elbow into the gut of another, splintering ribs and fracturing bones.
+_Frothing from the mouth, a Blood Angel slams his gauntlet into the face of his dark eldar foe, then turns to drive his armoured elbow into the gut of another, splintering ribs and fracturing bones._
 
-These berserkers, different as they might be, are defined by an uncanny rage they enter when the dawn of battle rises. More than a mere emotion, their anger and ferocity are that of a cornered animal, yet their purpose is as clear as the eye of a storm.
+_These berserkers, different as they might be, are defined by an uncanny rage they enter when the dawn of battle rises. More than a mere emotion, their anger and ferocity are that of a cornered animal, yet their purpose is as clear as the eye of a storm._
 
-For some, their rage springs from the communion of technology and flesh, using cybernetics to quell any unnecessary emotions to fuel their fury in battle. For others, this rage is forged from years of battle, discipline, and dedication to their cause.
+_For some, their rage springs from the communion of technology and flesh, using cybernetics to quell any unnecessary emotions to fuel their fury in battle. For others, this rage is forged from years of battle, discipline, and dedication to their cause._
 
-Quick Build
+### Quick Build
 
 You can make a berserker quickly by following these suggestions. First, make Strength your highest ability modifier. Your next highest score should be Constitution and Dexterity. Second, choose the mercenary background.
 
