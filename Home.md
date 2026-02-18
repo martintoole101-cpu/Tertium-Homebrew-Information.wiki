@@ -26,6 +26,8 @@ _Beneath the supersurface exists an underworld long since hidden away from the w
 
 - [Backgrounds](Backgrounds)
 
+- [Custom Character Sheet](Character-sheet)
+
 ## Items
 - [Armour and Shields](Armour-and-Shields)
 
