@@ -7,7 +7,7 @@ Available classes for Tertium Campaign
 
 - [Mechanician](Mechanician)
 
-- [Psyker](Mechanician)
+- [Psyker](Psyker)
 
 - [Renegade](Renegade)
 
