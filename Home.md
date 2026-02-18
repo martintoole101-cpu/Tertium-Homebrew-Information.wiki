@@ -5,8 +5,6 @@ Welcome to the Tertium-Homebrew-Information wiki!
 ## Lore
 - [Tertium Introduction](lore/Tertium-Introduction)
 
-- [Players Information](lore/Players-Information)
-
 - [Rules Changes](lore/Rules-Changes)
 
 ## Character Information
