@@ -39,6 +39,8 @@
 
 - [Spells](Spells)
 
+- [Backgrounds](Backgrounds)
+
 ## Items
 - [Armour and Shields](Armour-and-Shields)
 
