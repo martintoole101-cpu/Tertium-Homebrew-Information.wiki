@@ -1,6 +1,6 @@
 Imperial languages are those present within the Imperium. These languages typically represent drastically different dialects or ciphers, rather than entirely unique languages.
 
- 
+
 
 **_Heretic._** Cultists, mutants, and heretics that have found themselves affiliated with the Ruinous Powers speak this guttural mixture of slang and Low Gothic to identify themselves and enemies.
 
@@ -16,8 +16,9 @@ Imperial languages are those present within the Imperium. These languages typica
 
 **_Underworld._** From smugglers to chem dealers, Underworld is the language used for thieves, outlaws, and criminals. It is full of slang, misnomers, and terms used to confuse or disorient listeners unfamiliar with this language.
 
- 
 
+
+|                |                                                                                 |            |
 | -------------- | ------------------------------------------------------------------------------- | ---------- |
 | **Language**   | **Typical Speakers**                                                            | **Script** |
 | Heretic        | Heretics, cultists, mutants                                                     | Gothic     |
@@ -45,6 +46,7 @@ Exotic languages are obscure, alien, or only encountered within a small subset o
 
 **_Tau._** The language of the Tau, consisting of light consonants and complex phrases. It is often spoken with intricate idioms.
 
+|              |                                                          |              |
 | ------------ | -------------------------------------------------------- | ------------ |
 | **Language** | **Typical Speakers**                                     | **Script**   |
 | Aeldari      | Eldar: craftworld, dark eldar, and exodite eldar, Sslyth | Aeldari      |
@@ -53,7 +55,3 @@ Exotic languages are obscure, alien, or only encountered within a small subset o
 | Necrontyr    | Necron                                                   | Necron Runes |
 | Orkish       | Orks, gretchins                                          | —            |
 | Tau          | Tau, Gue'vesa (humans), kroot, vespid                    | Tau          |
-
-
-
-
