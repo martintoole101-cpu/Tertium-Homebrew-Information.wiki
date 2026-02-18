@@ -1,1 +1,1 @@
-[Berserker](class/Berserker)
+[Berserker](Class/Berserker)
