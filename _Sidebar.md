@@ -62,6 +62,8 @@
 
 [Backgrounds](Backgrounds)
 
+[Character Sheet](Character-sheet)
+
 ## Items
 [Armour and Shields](Armour-and-Shields)
 
