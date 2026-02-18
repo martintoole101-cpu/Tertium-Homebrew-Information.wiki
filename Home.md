@@ -3,28 +3,28 @@ Welcome to the Tertium-Homebrew-Information wiki!
 # Project Navigation
 
 ## Lore
-[Tertium Introduction](lore/Tertium-Introduction)
+- [Tertium Introduction](lore/Tertium-Introduction)
 
-[Players Information](lore/Players-Information)
+- [Players Information](lore/Players-Information)
 
-[Rules Changes](lore/Rules-Changes)
+- [Rules Changes](lore/Rules-Changes)
 
 ## Character Information
-[Class](character-information/Class)
+- [Class](character-information/Class)
 
-[Race](character-information/Race)
+- [Race](character-information/Race)
 
-[Feats](character-information/Feats)
+- [Feats](character-information/Feats)
 
-[Languages](character-information/Languages)
+- [Languages](character-information/Languages)
 
-[Spells](character-information/Spells)
+- [Spells](character-information/Spells)
 
 ## Items
-[Armour and Shields](items/Armour-and-Shields)
+- [Armour and Shields](items/Armour-and-Shields)
 
-[Items List](items/Items-List)
+- [Items List](items/Items-List)
 
-[Wealth](items/Wealth)
+- [Wealth](items/Wealth)
 
-[Weapons and Properties](items/Weapons-and-Properties)
+- [Weapons and Properties](items/Weapons-and-Properties)
