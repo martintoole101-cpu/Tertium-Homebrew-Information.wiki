@@ -24,6 +24,8 @@ _Beneath the supersurface exists an underworld long since hidden away from the w
 
 - [Spells](Spells)
 
+- [Backgrounds](Backgrounds)
+
 ## Items
 - [Armour and Shields](Armour-and-Shields)
 
