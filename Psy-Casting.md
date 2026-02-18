@@ -1,322 +1,332 @@
 ### At-Will Powers
 
-[[#Fire Bolt]]
+[Fire Bolt](#fire-bolt)
 
-[[#Glowing Wisps]]
+[Glowing Wisps](#glowing-wisps)
 
-[[#Invoke Phenomena]]
+[Invoke Phenomena](#invoke-phenomena)
 
-[[#Message]]
+[Message](#message)
 
-[[#Mind Sliver]]
+[Mind Sliver](#mind-sliver)
 
-[[#Plague Dart]]
+[Plague Dart](#plague-dart)
 
-[[#Psychic Hand]]
+[Psychic Hand](#psychic-hand)
 
-[[#Ray of Frost]]
+[Ray of Frost](#ray-of-frost)
 
-[[#Sacred Flame]]
+[Sacred Flame](#sacred-flame)
 
-[[#Smite]]
+[Smite](#smite)
 
-[[#Spare the Dying]]
+[Spare the Dying](#spare-the-dying)
+
 
 ### 1st level
 
-[[#Avert Warp]]
+[Avert Warp](#avert-warp)
 
-[[#Burning Hands]]
+[Burning Hands](#burning-hands)
 
-[[#Chaos Orb]]
+[Chaos Orb](#chaos-orb)
 
-[[#Charm Person]]
+[Charm Person](#charm-person)
 
-[[#Command]]
+[Command](#command)
 
-[[#Detect Warp]]
+[Detect Warp](#detect-warp)
 
-[[#Dissonant Whispers]]
+[Dissonant Whispers](#dissonant-whispers)
 
-[[#Embolden]]
+[Embolden](#embolden)
 
-[[#False Life]]
+[False Life](#false-life)
 
-[[#Hellish Rebuke]]
+[Hellish Rebuke](#hellish-rebuke)
 
-[[#Identify]]
+[Identify](#identify)
 
-[[#Mask of the Deceiver]]
+[Mask of the Deceiver](#mask-of-the-deceiver)
 
-[[#Pestilent Touch]]
+[Pestilent Touch](#pestilent-touch)
 
-[[#Psychic Armor]]
+[Psychic Armor](#psychic-armor)
 
-[[#Ray of Contagion]]
+[Ray of Contagion](#ray-of-contagion)
 
-[[#Seal Wounds]]
+[Seal Wounds](#seal-wounds)
 
-[[#Sense Emotion]]
+[Sense Emotion](#sense-emotion)
 
-[[#Stitch Flesh]]
+[Stitch Flesh](#stitch-flesh)
 
-[[#Summon Familiar]]
+[Summon Familiar](#summon-familiar)
 
-[[#Taldeer’s Glint]]
+[Taldeer’s Glint](#taldeers-glint)
 
-[[#Witch Bolt]]
+[Witch Bolt](#witch-bolt)
+
 
 ### 2nd level
 
-[[#Alter Self]]
+[Alter Self](#alter-self)
 
-[[#Augury]]
+[Augury](#augury)
 
-[[#Blindness/Deafness]]
+[Blindness/Deafness](#blindnessdeafness)
 
-[[#Crown of Madness]]
+[Crown of Madness](#crown-of-madness)
 
-[[#Darkness]]
+[Darkness](#darkness)
 
-[[#Darkvision]]
+[Darkvision](#darkvision)
 
-[[#Detect Invisibility]]
+[Detect Invisibility](#detect-invisibility)
 
-[[#Detect Thoughts]]
+[Detect Thoughts](#detect-thoughts)
 
-[[#Enhance Ability]]
+[Enhance Ability](#enhance-ability)
 
-[[#Enhance Weapon]]
+[Enhance Weapon](#enhance-weapon)
 
-[[#Enlarge/Reduce]]
+[Enlarge/Reduce](#enlargereduce)
 
-[[#Flame Blade]]
+[Flame Blade](#flame-blade)
 
-[[#Flaming Sphere]]
+[Flaming Sphere](#flaming-sphere)
 
-[[#Hold Person]]
+[Hold Person](#hold-person)
 
-[[#Invisibility]]
+[Invisibility](#invisibility)
 
-[[#Lesser Restoration]]
+[Lesser Restoration](#lesser-restoration)
 
-[[#Levitate]]
+[Levitate](#levitate)
 
-[[#Malcador’s Scorcher]]
+[Malcador’s Scorcher](#malcadors-scorcher)
 
-[[#Marabas’s Psychic Aura]]
+[Marabas’s Psychic Aura](#marabass-psychic-aura)
 
-[[#Mind Spike]]
+[Mind Spike](#mind-spike)
 
-[[#Mind Whip]]
+[Mind Whip](#mind-whip)
 
-[[#Scorching Ray]]
+[Scorching Ray](#scorching-ray)
 
-[[#Suggestion]]
+[Suggestion](#suggestion)
 
-[[#Warp Jump]]
+[Warp Jump](#warp-jump)
 
-[[#Waychanger’s Beam]]
+[Waychanger’s Beam](#waychangers-beam)
 
-[[#Zone of Truth]]
+[Zone of Truth](#zone-of-truth)
+
 
 ### 3rd level
 
-[[#Beacon of Hope]]
+[Beacon of Hope](#beacon-of-hope)
 
-[[#Bestow Curse]]
+[Bestow Curse](#bestow-curse)
 
-[[#Blink]]
+[Blink](#blink)
 
-[[#Call Lightning]]
+[Call Lightning](#call-lightning)
 
-[[#Clairvoyance]]
+[Clairvoyance](#clairvoyance)
 
-[[#Deny the Witch]]
+[Deny the Witch](#deny-the-witch)
 
-[[#Disrupt Warp]]
+[Disrupt Warp](#disrupt-warp)
 
-[[#Fear]]
+[Fear](#fear)
 
-[[#Feign Death]]
+[Feign Death](#feign-death)
 
-[[#Fireball]]
+[Fireball](#fireball)
 
-[[#Fly]]
+[Fly](#fly)
 
-[[#Fracture Warp]]
+[Fracture Warp](#fracture-warp)
 
-[[#Mass Stitch Flesh]]
+[Mass Stitch Flesh](#mass-stitch-flesh)
 
-[[#Nondetection]]
+[Nondetection](#nondetection)
 
-[[#Psychic Circle]]
+[Psychic Circle](#psychic-circle)
 
-[[#Remove Curse]]
+[Remove Curse](#remove-curse)
 
-[[#Sending]]
+[Sending](#sending)
 
-[[#Speak with Dead]]
+[Speak with Dead](#speak-with-dead)
 
-[[#Spirit Guardians]]
+[Spirit Guardians](#spirit-guardians)
 
-[[#Vampiric Touch]]
+[Vampiric Touch](#vampiric-touch)
+
 
 ### 4th level
 
-[[#Arcane Eye]]
+[Arcane Eye](#arcane-eye)
 
-[[#Banishment]]
+[Banishment](#banishment)
 
-[[#Blight]]
+[Blight](#blight)
 
-[[#Charm Monster]]
+[Charm Monster](#charm-monster)
 
-[[#Control Water]]
+[Control Water](#control-water)
 
-[[#Divination]]
+[Divination](#divination)
 
-[[#Divine Area]]
+[Divine Area](#divine-area)
 
-[[#Greater Invisibility]]
+[Greater Invisibility](#greater-invisibility)
 
-[[#Relocation]]
+[Relocation](#relocation)
 
-[[#Shadow of Magnus]]
+[Shadow of Magnus](#shadow-of-magnus)
+
 
 ### 5th level
 
-[[#Banishing Ward]]
+[Banishing Ward](#banishing-ward)
 
-[[#Circle of Power]]
+[Circle of Power](#circle-of-power)
 
-[[#Commune]]
+[Commune](#commune)
 
-[[#Cone of Cold]]
+[Cone of Cold](#cone-of-cold)
 
-[[#Contagion]]
+[Contagion](#contagion)
 
-[[#Dawn]]
+[Dawn](#dawn)
 
-[[#Destructive Wave]]
+[Destructive Wave](#destructive-wave)
 
-[[#Dominate Person]]
+[Dominate Person](#dominate-person)
 
-[[#Flame Strike]]
+[Flame Strike](#flame-strike)
 
-[[#Geas]]
+[Geas](#geas)
 
-[[#Greater Restoration]]
+[Greater Restoration](#greater-restoration)
 
-[[#Hold Monster]]
+[Hold Monster](#hold-monster)
 
-[[#Immolation]]
+[Immolation](#immolation)
 
-[[#Maelstrom]]
+[Maelstrom](#maelstrom)
 
-[[#Mass Seal Wounds]]
+[Mass Seal Wounds](#mass-seal-wounds)
 
-[[#Modify Memory]]
+[Modify Memory](#modify-memory)
 
-[[#Planar Binding]]
+[Planar Binding](#planar-binding)
 
-[[#Scrying]]
+[Scrying](#scrying)
 
-[[#Telekinesis]]
+[Telekinesis](#telekinesis)
 
-[[#Wall of Force]]
+[Wall of Force](#wall-of-force)
+
 
 ### 6th level
 
-[[#Beseech Warp Entity]]
+[Beseech Warp Entity](#beseech-warp-entity)
 
-[[#Chain Lightning]]
+[Chain Lightning](#chain-lightning)
 
-[[#Circle of Death]]
+[Circle of Death](#circle-of-death)
 
-[[#Disintegrate]]
+[Disintegrate](#disintegrate)
 
-[[#Eyebite]]
+[Eyebite](#eyebite)
 
-[[#Forbiddance]]
+[Forbiddance](#forbiddance)
 
-[[#Gate of Infinity]]
+[Gate of Infinity](#gate-of-infinity)
 
-[[#Harm]]
+[Harm](#harm)
 
-[[#Heal]]
+[Heal](#heal)
 
-[[#Mass Suggestion]]
+[Mass Suggestion](#mass-suggestion)
 
-[[#Psychic Crush]]
+[Psychic Crush](#psychic-crush)
 
-[[#itual of Champions]]
+[itual of Champions](#itual-of-champions)
 
-[[#Soul Cage]]
+[Soul Cage](#soul-cage)
 
-[[#Summon Daemon]]
+[Summon Daemon](#summon-daemon)
 
-[[#True Seeing]]
+[True Seeing](#true-seeing)
+
 
 ### 7th level
 
-[[#Eldritch Spears]]
+[Eldritch Spears](#eldritch-spears)
 
-[[#Etherealness]]
+[Etherealness](#etherealness)
 
-[[#Finger of Death]]
+[Finger of Death](#finger-of-death)
 
-[[#Fire Storm]]
+[Fire Storm](#fire-storm)
 
-[[#Plane Shift]]
+[Plane Shift](#plane-shift)
 
-[[#Regenerate]]
+[Regenerate](#regenerate)
 
-[[#Sequester]]
+[Sequester](#sequester)
 
-[[#Symbol]]
+[Symbol](#symbol)
 
-[[#Teleport]]
+[Teleport](#teleport)
 
-[[#Word of Eschaton]]
+[Word of Eschaton](#word-of-eschaton)
+
 
 ### 8th level
 
-[[#Control Weather]]
+[Control Weather](#control-weather)
 
-[[#Demiplane]]
+[Demiplane](#demiplane)
 
-[[#Dominate Monster]]
+[Dominate Monster](#dominate-monster)
 
-[[#Earthquake]]
+[Earthquake](#earthquake)
 
-[[#Mind Blank]]
+[Mind Blank](#mind-blank)
 
-[[#Null Field]]
+[Null Field](#null-field)
 
-[[#Telepathy]]
+[Telepathy](#telepathy)
 
-[[#Temporal Weave]]
+[Temporal Weave](#temporal-weave)
+
 
 ### 9th level
 
-[[#Blade of Disaster]]
+[Blade of Disaster](#blade-of-disaster)
 
-[[#Foresight]]
+[Foresight](#foresight)
 
-[[#Invoke Death]]
+[Invoke Death](#invoke-death)
 
-[[#Magnus’s Meteor Storm]]
+[Magnus’s Meteor Storm](#magnuss-meteor-storm)
 
-[[#Mind War]]
+[Mind War](#mind-war)
 
-[[#Psygate]]
+[Psygate](#psygate)
 
-[[#Reincarnate]]
+[Reincarnate](#reincarnate)
 
-[[#Warp Storm]]
+[Warp Storm](#warp-storm)
 
-[[#Weave Reality]]
+[Weave Reality](#weave-reality)
+
 
   
 
