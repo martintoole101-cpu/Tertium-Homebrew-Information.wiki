@@ -18,7 +18,6 @@ Imperial languages are those present within the Imperium. These languages typica
 
  
 
-|                |                                                                                 |            |
 | -------------- | ------------------------------------------------------------------------------- | ---------- |
 | **Language**   | **Typical Speakers**                                                            | **Script** |
 | Heretic        | Heretics, cultists, mutants                                                     | Gothic     |
@@ -46,7 +45,6 @@ Exotic languages are obscure, alien, or only encountered within a small subset o
 
 **_Tau._** The language of the Tau, consisting of light consonants and complex phrases. It is often spoken with intricate idioms.
 
-|              |                                                          |              |
 | ------------ | -------------------------------------------------------- | ------------ |
 | **Language** | **Typical Speakers**                                     | **Script**   |
 | Aeldari      | Eldar: craftworld, dark eldar, and exodite eldar, Sslyth | Aeldari      |
