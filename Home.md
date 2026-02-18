@@ -1,7 +1,9 @@
 Welcome to the Tertium-Homebrew-Information wiki!
 
-Normal Text
-# One #
-## Two #
-### Three #
-#### Four #
+# Project Navigation
+
+## Lore
+[Players Information](lore/Players-Information)
+## Character Information
+
+## Items
