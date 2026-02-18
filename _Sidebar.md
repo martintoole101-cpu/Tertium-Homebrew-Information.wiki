@@ -7,7 +7,10 @@
 - [Rules Changes](Rules-Changes)
 
 ## Character Information
-- [Class](Class)
+<details>
+<summary> Class </summary>
+
+</details>
 
 - [Race](Race)
 
