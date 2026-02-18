@@ -28,7 +28,10 @@
 
 </details>
 
-- [Race](Race)
+<details>
+<summary> Race </summary>
+
+</details>
 
 - [Feats](Feats)
 
