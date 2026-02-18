@@ -4,7 +4,7 @@ Quick Build
 
 You can make a crusader quickly by following these suggestions. First, make Strength or Dexterity your highest ability modifier, depending if you want to focus on melee or ranged combat (or finesse weapons). Your next highest score should be Constitution. Second, choose the acolyte background.
 
-Class Features
+## Class Features
 
 As a crusader, you gain the following class features.
 
@@ -42,7 +42,7 @@ You start with the following items, plus anything provided by your background.
 
 (a) a dungeoneer's pack or (b) an explorer's pack
 
-The Crusader
+## The Crusader
 
 |   |   |   |   |
 |---|---|---|---|
@@ -68,7 +68,7 @@ The Crusader
 |19th|+6|Ability Score Increase|19|
 |20th|+6|Divine Intervention Improvement|20|
 
-Fighting Style
+### Fighting Style
 
 You adopt a particular style of fighting as your specialty. Choose a Fighting Style from the list of optional features. You can't take the same Fighting Style option more than once, even if you get to choose again.
 
@@ -88,13 +88,13 @@ You adopt a particular style of fighting as your specialty. Choose a Fighting St
 
 **_Unarmed Fighting._** Your unarmed strikes can deal bludgeoning damage equal to 1d6 + your Strength modifier on a hit. If you aren’t wielding any weapons or a shield when you make the attack roll, the d6 becomes a d8. At the start of each of your turns, you can deal 1d4 bludgeoning damage to one creature grappled by you.
 
-Vengeful Strike
+### Vengeful Strike
 
 You can make allies strike, even when it is not their turn. As a bonus action, you can allow an allied creature within 60 feet of you that can hear or see you to make one weapon attack using their reaction.
 
 You can use this feature a number of times equal to your proficiency bonus, and you regain all expended uses at the end of a short or long rest.
 
-Valor
+### Valor
 
 Beginning at 2nd level, you can inspire others through stirring words or rallying cries. Your valor is represented by several valor points. Your crusader level determines the number of points you have, as shown in the Valor Points column of the Crusader table.
 
@@ -110,23 +110,23 @@ You regain any expended uses of valor when you finish a short or long rest.
 
 Your Valor die changes when you reach certain levels in this class. The die becomes a d8 at 5th level, a d10 at 10th level, and a d12 at 15th level.
 
-Faithful Rest
+### Faithful Rest
 
 At 2nd level, you can use oration to help your allies recover during a short rest. If you or any friendly creatures who can hear your performance spend one or more Hit Dice to regain hit points at the end of a short rest, each of those creatures regains an extra amount of hit points equal to one roll of your valor die.
 
-Crusader Oath
+### Crusader Oath
 
 Starting at 3rd level, you take the crusader oath that binds you to service. This oath is something that each crusader takes personally, sometimes in front of a cleric or professor of their faith, and personally interprets based on their own beliefs, ethics, and experiences. You gain features for this oath at 3rd, 7th, and 14th level.
 
-Ability Score Improvement
+### Ability Score Improvement
 
 When you reach 4th level, and again at 8th, 12th, 16th, and 19th level, you can increase one ability score of your choice by 2, or you can increase two ability scores of your choice by 1. As normal, you can’t increase an ability score above 20 using this feature.
 
-Extra Attack
+### Extra Attack
 
 Beginning at 5th level, you can attack twice, instead of once, whenever you take the Attack action on your turn.
 
-Battle Cry
+### Battle Cry
 
 At 6th level, you gain the ability to shrug off mind-influencing effects for yourself and your teammates. As a bonus action, you can start a chant, mantra, or speech that lasts for 1 minute. During that time, you and any friendly creatures within 60 feet of you have advantage on saving throws against being frightened and charmed. A creature must be able to hear you to gain this benefit. The performance ends early if you are incapacitated or silenced or if you voluntarily end it (no action required).
 
@@ -134,13 +134,13 @@ Once you use this feature, you can’t use it again until you finish a short or 
 
 At 11th level, you and any friendly creatures within 60 feet of you have immunity to being frightened and charmed when you use this feature..
 
-Last Stand
+### Last Stand
 
 Beginning at 9th level, your resolve causes you and your allies to keep going. When you or an allied creature within 60 feet of you that can see you is reduced to 0 hit points but not killed outright, you can use your reaction to cause that creature to drop to 1 hit point instead, and you can’t use this feature again until you finish a long rest.
 
 You can use this feature twice between long rests starting at 13th level and three times between long rests starting at 17th level.
 
-Divine Intervention
+### Divine Intervention
 
 Beginning at 10th level, you can call on a miracle to intervene on your behalf when your need is great.
 
@@ -148,17 +148,17 @@ Imploring for a miracle requires your action. Describe the assistance you seek, 
 
 At 20th level, your call for intervention succeeds automatically, no roll required.
 
-Closed Mind
+### Closed Mind
 
 Starting at 17th level, your mind is set in its path to see through any deception. You automatically succeed on saving throws against illusions, having your thoughts read, and your mood altered. Additionally, you have immunity to psionic damage.
 
-Duty Unto Death
+### Duty Unto Death
 
 At 18th level, you and allied creatures without 60 feet of you that can hear you are always under the effects of your battle cry feature. This effect is suspended if you are incapacitated or silenced.
 
 Additionally, at the end of a long rest, you can choose up to ten creatures within 60 feet of you that can hear you, and give them a rousing speech. Their maximum and current hit points increase by an amount equal to your crusader level. This benefit lasts for 8 hours, or until you die.
 
-Crusader Oaths
+### Crusader Oaths
 
 Each crusader takes an oath, and up until this point, they might have viewed their journey up until this point merely training for what is to come. A crusader oath is what binds them to service of their cause, but many crusaders have their own vision of what their oath means, and what it means to break their oath. If an oath is broken, a crusader may decide to take another oath, or to seek penitence or forgiveness by a priest or professor of their faith or creed.
 
