@@ -1,1 +1,2 @@
-- [Lore](Lore)
+# [Home](home)
+## [Lore](Lore)
