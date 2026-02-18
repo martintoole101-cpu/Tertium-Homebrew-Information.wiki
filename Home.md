@@ -3,9 +3,9 @@ Welcome to the Tertium-Homebrew-Information wiki!
 # Project Navigation
 
 ## Lore
-- [Tertium Introduction](lore/Tertium-Introduction)
+- [Tertium Introduction](home/Tertium-Introduction)
 
-- [Rules Changes](lore/Rules-Changes)
+- [Rules Changes](home/Rules-Changes)
 
 ## Character Information
 - [Class](character-information/Class)
