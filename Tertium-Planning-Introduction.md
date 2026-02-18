@@ -1,0 +1,5 @@
+Thousands of years in the future from when Dungeons and Dragons are traditionally set exists the world Atoma Prime and its towering capital, Tertium. As a hive city on a factory world, Tertium exists as a continuous city from beneath where sea level once existed and stretches above the clouds. It consists of a series of layers that builds upon itself to a central spire. The high gothic architecture of the supersurface makes it a beautiful but hostile environment that fills the skyline with vaulted roofs, flying buttresses and arched walkways that connect the towering administrative and executive offices.
+
+Rich and powerful aristocrats control the production of resources and their shipments that prevents Atoma Prime from slipping into complete economic collapse. These aristocrats work to oppress the working class and maximise their productivity regardless of the cost.
+
+Beneath the supersurface exists an underworld long since hidden away from the warmth of the sun. The subsurface levels are a scrappy, dirty and unknown environment that has been forgotten by the surface.
