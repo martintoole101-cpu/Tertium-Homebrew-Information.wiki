@@ -2,7 +2,7 @@ Welcome to the Tertium-Homebrew-Information wiki!
 
 # Project Navigation
 
-## [Lore]
+## [Lore](Lore)
 
 ## Character Information
 - [Class](home/Class)
