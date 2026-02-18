@@ -51,7 +51,10 @@
 
 [Languages](Languages)
 
-[Spells](Spells)
+<details>
+<summary> Spells </summary>
+
+</details>
 
 [Backgrounds](Backgrounds)
 
