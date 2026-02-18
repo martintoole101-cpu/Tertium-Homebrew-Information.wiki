@@ -6,6 +6,7 @@ _Rich and powerful aristocrats control the production of resources and their shi
 _Beneath the supersurface exists an underworld long since hidden away from the warmth of the sun. The subsurface levels are a scrappy, dirty and unknown environment that has been forgotten by the surface._
 
 _You are the rejects of the Imperium of Man. Once part of the honourable backbone of the imperium, the accusations against you have left you undesirable to the defenders of humanity. Through your toils may you find salvation in the God Emperor, but for now your ass is mine. You are being sent into Tertium, and under my orders you might even make it out alive. For now prepare for descent and await further orders rejects. _
+
 _Inquisitor Grendyl_
 
 You play as rejected soldiers of the Imperial Guard, sent into Tertium as penance for your crimes. Regardless of your accused crime, your sentence is certain death at the hands of the rebels, xenos or chaos that thrives in the underbelly of your new prison.
