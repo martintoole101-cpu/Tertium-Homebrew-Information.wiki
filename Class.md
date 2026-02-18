@@ -1,5 +1,5 @@
 Available classes for Tertium Campaign
-- [Berserker](Class/Berserker)
+- [Berserker](Berserker)
 
 - [Crusader](Class/Crusader)
 
