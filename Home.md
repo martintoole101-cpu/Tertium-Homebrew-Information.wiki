@@ -9,15 +9,15 @@ Welcome to the Tertium-Homebrew-Information wiki!
 - [Rules Changes](Rules-Changes)
 
 ## Character Information
-- [Class](home/Class)
+- [Class](Class)
 
-- [Race](home/Race)
+- [Race](Race)
 
-- [Feats](home/Feats)
+- [Feats](Feats)
 
-- [Languages](home/Languages)
+- [Languages](Languages)
 
-- [Spells](home/Spells)
+- [Spells](Spells)
 
 ## Items
 - [Armour and Shields](home/Armour-and-Shields)
