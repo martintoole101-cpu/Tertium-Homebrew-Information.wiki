@@ -31,6 +31,20 @@
 <details>
 <summary> Race </summary>
 
+- [Blank](Blank)
+
+- [Human](Human)
+
+- [Mutant](Mutant)
+
+- [Ogryn](Ogryn)
+
+- [Ratling](Ratling)
+
+- [Squat](Squat)
+
+- [Techfused](Techfused)
+
 </details>
 
 - [Feats](Feats)
