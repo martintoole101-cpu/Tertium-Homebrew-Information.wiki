@@ -1,16 +1,16 @@
 Available classes for Tertium Campaign
 - [Berserker](Berserker)
 
-- [Crusader](Class/Crusader)
+- [Crusader](Crusader)
 
-- [Exorcist](Class/Exorcist)
+- [Exorcist](Exorcist)
 
-- [Mechanician](Class/Mechanician)
+- [Mechanician](Mechanician)
 
-- [Psyker](Class/Mechanician)
+- [Psyker](Mechanician)
 
-- [Renegade](Class/Renegade)
+- [Renegade](Renegade)
 
-- [Soldier](Class/Soldier)
+- [Soldier](Soldier)
 
-- [Warlock](Class/Warlock)
+- [Warlock](Warlock)
