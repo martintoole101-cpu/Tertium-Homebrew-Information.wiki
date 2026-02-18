@@ -1,3 +1,3 @@
-- [Tertium Introduction](Lore/Tertium-Introduction)
+- [Tertium Introduction](Tertium-Introduction)
 
-- [Rules Changes](Lore/Rules-Changes)
+- [Rules Changes](Rules-Changes)
