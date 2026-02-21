@@ -34,7 +34,7 @@ The available classes are similar to Dungeons and Dragons classes. Races are cus
 
 - [Backgrounds](Backgrounds)
 
-- [Custom Character Sheet](Character-sheet)
+- [Custom Character Sheet](Custom-Character-sheet)
 
 ## Items
 - [Armour and Shields](Armour-and-Shields)
