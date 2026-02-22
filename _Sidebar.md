@@ -18,7 +18,7 @@
 
 - [Mechanician](Mechanician)
 
-- [Psyker](Mechanician)
+- [Psyker](Psyker)
 
 - [Renegade](Renegade)
 
