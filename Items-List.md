@@ -535,7 +535,7 @@ A security kit includes the tools and electronic components necessary to bypass 
 
 **_Armstech’s Tools._** This kit contains tools used to clean weapons, adjust sights, and provide maintenance to weapons, from lasguns to melta pistols. Proficiency with this kit lets you add your proficiency bonus to any ability checks you make to repair, maintain, or modify weapons
 
-**_ Chirurgeon’s Tools_** This set of tools contains a set of calipers, a bonesaw, vials of anesthesia, scalpels, and items needed to perform amputations, remove tumors or foreign objects, and applying grafts. Proficiency in these tools allows you to add your proficiency bonus to your checks to perform such operations.
+**_Chirurgeon’s Tools_** This set of tools contains a set of calipers, a bonesaw, vials of anesthesia, scalpels, and items needed to perform amputations, remove tumors or foreign objects, and applying grafts. Proficiency in these tools allows you to add your proficiency bonus to your checks to perform such operations.
 
 ### Torturer’s Kit
 
